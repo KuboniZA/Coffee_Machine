@@ -32,7 +32,10 @@ resources = {
 
 # TODO: 1. Print Report.
 def print_report():
-    print(f"\nThe machine currently has:\n{resources['water']}ml water\n{resources['milk']}ml milk\n{resources['coffee']}g coffee\n")
+    return f"\nThe machine currently has:\n{resources['water']}ml water\n{resources['milk']}ml milk\n{resources['coffee']}g coffee\n"
+    
+    # print(f"\nThe machine currently has:\n{resources['water']}ml water\n{resources['milk']}ml milk\n{resources['coffee']}g coffee\n")
+# print_report()
 
 # TODO 2. Check that resources are sufficient.
 
@@ -42,4 +45,3 @@ def print_report():
 
 # TODO 4. Check that the treansaction was successful.
 
-print_report()
