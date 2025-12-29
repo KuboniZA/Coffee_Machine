@@ -32,7 +32,7 @@ resources = {
 
 # TODO: 1. Print Report.
 def print_report():
-    print(f"The machine currently has:\n{resources['water']}ml water\n{resources['milk']}ml milk\n{resources['coffee']}g coffee")
+    print(f"\nThe machine currently has:\n{resources['water']}ml water\n{resources['milk']}ml milk\n{resources['coffee']}g coffee\n")
 
 # TODO 2. Check that resources are sufficient.
 
